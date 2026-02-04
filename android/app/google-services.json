@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "580696416868",
+    "project_id": "chatrealtime-d24bd",
+    "storage_bucket": "chatrealtime-d24bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:580696416868:android:2a9c80ec0ad8c27e823571",
+        "android_client_info": {
+          "package_name": "com.example.chat_realtime"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0y8LmwSMY2bCX0xSWZJkvb6ooz4RI6ks"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
