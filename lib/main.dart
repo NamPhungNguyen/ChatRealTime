@@ -1,7 +1,9 @@
+import 'package:chat_realtime/routes/app_pages.dart';
 import 'package:chat_realtime/theme/app_theme.dart';
-import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
+import 'package:flutter/material.dart';
 import 'package:get/get_navigation/get_navigation.dart';
+
 import 'firebase_options.dart';
 
 void main() async {
@@ -16,10 +18,11 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GetMaterialApp(
-      title: "Chat App",
       debugShowCheckedModeBanner: false,
       themeMode: ThemeMode.light,
       theme: AppTheme.lightTheme,
+      initialRoute: AppPages.initial,
+      getPages: AppPages.routes,
     );
   }
 }
